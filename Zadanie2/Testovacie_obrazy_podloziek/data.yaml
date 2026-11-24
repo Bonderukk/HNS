@@ -1,0 +1,6 @@
+train: images
+val: images
+test: images
+
+nc: 4
+names: ['burr', 'circular_cavity', 'excess_material', 'scratch']

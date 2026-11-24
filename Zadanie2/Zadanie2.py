@@ -13,7 +13,7 @@ from ultralytics import RTDETR, YOLO
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "Dataset_Podlozky_Detekcia/TP26_detection-1/data.yaml"
-OWN = ROOT / "Testovacie_obrazy_podloziek/data.yaml"   # vlastne nafotene obrazy (ak existuju)
+OWN = ROOT / "Testovacie_obrazy_podloziek/data.yaml"   # vlastne obrazy (ak existuju)
 RUNS = ROOT / "runs"
 
 # spolocne hyperparametre vsetkych detektorov (vybrane cez "search")
