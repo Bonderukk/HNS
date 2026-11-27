@@ -1,0 +1,24 @@
+{
+  "n": 4998,
+  "length": 140,
+  "normal": 2919,
+  "anomaly": 2079,
+  "split": {
+    "train": {
+      "n": 3498,
+      "anomaly": 1455
+    },
+    "val": {
+      "n": 750,
+      "anomaly": 312
+    },
+    "test": {
+      "n": 750,
+      "anomaly": 312
+    }
+  },
+  "missing": 0,
+  "duplicates": 0,
+  "row_mean_abs_max": 2.580029558885144e-07,
+  "row_std_mean": 0.9964222311973572
+}
